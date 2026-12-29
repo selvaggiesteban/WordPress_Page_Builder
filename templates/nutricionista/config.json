@@ -1,0 +1,436 @@
+{
+  "name": "Nutricionista",
+  "description": "Plantilla profesional para nutricionistas y dietistas. Incluye servicios, proceso, testimonios, calculadora y formulario de cita.",
+  "category": "health",
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "hero",
+      "order": 0,
+      "settings": {
+        "background_type": "image",
+        "background_image": "",
+        "overlay_opacity": 55,
+        "badge_text": "Nutricionista Colegiada",
+        "badge_icon": "fas fa-apple-alt",
+        "title": "Transforma Tu Relación con la Comida",
+        "title_highlight": "Transforma",
+        "subtitle": "Planes nutricionales personalizados para alcanzar tus objetivos de salud. Sin dietas restrictivas, con resultados duraderos.",
+        "cta_primary_text": "Reservar Consulta",
+        "cta_primary_url": "#contacto",
+        "cta_primary_icon": "fas fa-calendar-alt",
+        "cta_secondary_text": "Ver Servicios",
+        "cta_secondary_url": "#servicios",
+        "cta_secondary_icon": "fas fa-arrow-down",
+        "stats": [
+          {
+            "number": "1500",
+            "suffix": "+",
+            "label": "Pacientes atendidos"
+          },
+          {
+            "number": "95",
+            "suffix": "%",
+            "label": "Logran sus objetivos"
+          },
+          {
+            "number": "10",
+            "suffix": "+",
+            "label": "Años de experiencia"
+          }
+        ],
+        "show_scroll_indicator": true
+      }
+    },
+    {
+      "id": "why_us_1",
+      "type": "why_us",
+      "order": 1,
+      "settings": {
+        "section_tag": "Mi Enfoque",
+        "title": "Nutrición basada en evidencia",
+        "title_highlight": "evidencia",
+        "subtitle": "Un enfoque personalizado que combina ciencia, bienestar emocional y hábitos sostenibles.",
+        "columns": "3",
+        "features": [
+          {
+            "icon": "fas fa-user-check",
+            "title": "100% Personalizado",
+            "description": "Planes adaptados a tu estilo de vida, preferencias y objetivos específicos."
+          },
+          {
+            "icon": "fas fa-ban",
+            "title": "Sin Dietas Restrictivas",
+            "description": "Aprende a comer de todo sin prohibiciones. Cambios sostenibles, no temporales."
+          },
+          {
+            "icon": "fas fa-brain",
+            "title": "Enfoque Integral",
+            "description": "Trabajo conjunto: alimentación, emociones y hábitos de vida saludables."
+          },
+          {
+            "icon": "fas fa-mobile-alt",
+            "title": "Seguimiento Continuo",
+            "description": "Comunicación constante por WhatsApp para resolver dudas y motivarte."
+          },
+          {
+            "icon": "fas fa-flask",
+            "title": "Basado en Ciencia",
+            "description": "Recomendaciones actualizadas según las últimas investigaciones científicas."
+          },
+          {
+            "icon": "fas fa-heart",
+            "title": "Sin Culpa ni Ansiedad",
+            "description": "Trabajamos la relación emocional con la comida para un cambio real."
+          }
+        ]
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "services",
+      "order": 2,
+      "settings": {
+        "section_tag": "Servicios",
+        "title": "Cómo puedo ayudarte",
+        "title_highlight": "ayudarte",
+        "subtitle": "Programas diseñados para diferentes objetivos y necesidades.",
+        "services": [
+          {
+            "icon": "fas fa-weight",
+            "title": "Pérdida de Peso Saludable",
+            "description": "Alcanza tu peso ideal de forma gradual y sostenible, sin efecto rebote.",
+            "is_featured": true,
+            "badge_text": "Más Popular",
+            "features": [
+              {
+                "text": "Plan nutricional personalizado"
+              },
+              {
+                "text": "Menús semanales y recetas"
+              },
+              {
+                "text": "Seguimiento semanal"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-running",
+            "title": "Nutrición Deportiva",
+            "description": "Optimiza tu rendimiento con una alimentación adaptada a tu entrenamiento.",
+            "features": [
+              {
+                "text": "Periodización nutricional"
+              },
+              {
+                "text": "Suplementación inteligente"
+              },
+              {
+                "text": "Recuperación y rendimiento"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-heartbeat",
+            "title": "Nutrición Clínica",
+            "description": "Alimentación terapéutica para diabetes, colesterol, digestivo y más.",
+            "features": [
+              {
+                "text": "Diabetes y resistencia insulínica"
+              },
+              {
+                "text": "Síndrome metabólico"
+              },
+              {
+                "text": "Patologías digestivas"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "process_1",
+      "type": "process",
+      "order": 3,
+      "settings": {
+        "section_tag": "El Proceso",
+        "title": "Cómo trabajo contigo",
+        "title_highlight": "contigo",
+        "steps": [
+          {
+            "icon": "fas fa-clipboard-list",
+            "title": "Evaluación Inicial",
+            "description": "Historia clínica completa, análisis de hábitos y definición de objetivos."
+          },
+          {
+            "icon": "fas fa-utensils",
+            "title": "Plan Personalizado",
+            "description": "Diseño de tu plan nutricional adaptado a tu vida, gustos y necesidades."
+          },
+          {
+            "icon": "fas fa-sync-alt",
+            "title": "Seguimiento Activo",
+            "description": "Consultas periódicas para ajustar el plan y resolver dudas."
+          },
+          {
+            "icon": "fas fa-star",
+            "title": "Resultados Duraderos",
+            "description": "Consolidación de hábitos para mantener los resultados a largo plazo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "order": 4,
+      "settings": {
+        "section_tag": "Testimonios",
+        "title": "Historias de transformación",
+        "title_highlight": "transformación",
+        "auto_slide": true,
+        "testimonials": [
+          {
+            "text": "Después de años haciendo dietas que no funcionaban, por fin encontré un enfoque que funciona. He perdido 15 kilos y los mantengo sin esfuerzo.",
+            "author": "Marta Sánchez",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Como deportista, necesitaba optimizar mi nutrición. Los resultados en rendimiento y recuperación han sido increíbles.",
+            "author": "Carlos Ruiz",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Tengo diabetes tipo 2 y gracias a su seguimiento he reducido mi medicación. Mi endocrino está impresionado con mi progreso.",
+            "author": "Antonio López",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "calculator_1",
+      "type": "calculator",
+      "order": 5,
+      "settings": {
+        "section_tag": "Calcula tu Plan",
+        "title": "¿Qué plan necesitas?",
+        "title_highlight": "necesitas",
+        "subtitle": "Responde unas preguntas y te recomendaremos el mejor servicio para ti.",
+        "step1_title": "¿Cuál es tu objetivo principal?",
+        "reform_types": [
+          {
+            "value": "peso",
+            "label": "Perder peso",
+            "icon": "fas fa-weight"
+          },
+          {
+            "value": "deporte",
+            "label": "Rendimiento deportivo",
+            "icon": "fas fa-dumbbell"
+          },
+          {
+            "value": "salud",
+            "label": "Mejorar mi salud",
+            "icon": "fas fa-heartbeat"
+          },
+          {
+            "value": "habitos",
+            "label": "Comer mejor",
+            "icon": "fas fa-apple-alt"
+          }
+        ],
+        "step2_title": "¿Has trabajado antes con un nutricionista?",
+        "quality_options": [
+          {
+            "value": "no",
+            "label": "Nunca",
+            "price_modifier": "1"
+          },
+          {
+            "value": "si",
+            "label": "Sí, sin éxito",
+            "price_modifier": "1"
+          },
+          {
+            "value": "exito",
+            "label": "Sí, con resultados",
+            "price_modifier": "1"
+          }
+        ],
+        "step3_title": "Solicita tu consulta personalizada",
+        "zones": [
+          {
+            "value": "presencial",
+            "label": "Consulta presencial (Madrid)"
+          },
+          {
+            "value": "online",
+            "label": "Consulta online"
+          }
+        ],
+        "privacy_url": "/politica-privacidad",
+        "success_title": "¡Solicitud enviada!",
+        "success_message": "Te contactaré en 24-48 horas para agendar tu primera consulta."
+      }
+    },
+    {
+      "id": "faq_1",
+      "type": "faq",
+      "order": 6,
+      "settings": {
+        "section_tag": "Preguntas Frecuentes",
+        "title": "Dudas comunes",
+        "title_highlight": "comunes",
+        "open_first": true,
+        "faqs": [
+          {
+            "question": "¿Voy a pasar hambre con el plan nutricional?",
+            "answer": "No. Los planes están diseñados para que te sientas saciado/a. No creo en las dietas restrictivas que generan ansiedad y hambre constante."
+          },
+          {
+            "question": "¿Cuánto tiempo tardaré en ver resultados?",
+            "answer": "Depende de tus objetivos, pero la mayoría de pacientes notan cambios en energía y bienestar desde las primeras semanas. Los cambios físicos suelen verse a partir del primer mes."
+          },
+          {
+            "question": "¿Puedo hacer la consulta online?",
+            "answer": "Sí, ofrezco consultas online por videollamada con el mismo nivel de atención y seguimiento que las presenciales."
+          },
+          {
+            "question": "¿Tendré que eliminar alimentos de mi dieta?",
+            "answer": "Salvo casos clínicos específicos (alergias, intolerancias), no elimino grupos de alimentos. Aprenderás a comer de todo en las cantidades adecuadas."
+          },
+          {
+            "question": "¿Incluye menús y recetas?",
+            "answer": "Sí, recibirás propuestas de menús, recetas fáciles y listas de la compra para facilitarte el día a día."
+          }
+        ],
+        "cta_intro": "¿Tienes más preguntas?",
+        "cta_text": "Escríbeme",
+        "cta_url": "#contacto"
+      }
+    },
+    {
+      "id": "contact_1",
+      "type": "contact_form",
+      "order": 7,
+      "settings": {
+        "title": "Reserva tu consulta",
+        "title_highlight": "consulta",
+        "subtitle": "Da el primer paso hacia una alimentación saludable.",
+        "phone": "+34 600 00 00 00",
+        "email": "hola@nutricionista.com",
+        "address": "Calle Serrano 45, 28006 Madrid",
+        "hours": "Lunes a Viernes: 9:00 - 20:00",
+        "privacy_url": "/politica-privacidad",
+        "submit_text": "Reservar Cita",
+        "success_title": "¡Cita solicitada!",
+        "success_message": "Te contactaré pronto para confirmar tu consulta."
+      }
+    },
+    {
+      "id": "footer_1",
+      "type": "footer",
+      "order": 8,
+      "settings": {
+        "company_name": "Nutrición con Ciencia",
+        "description": "Consulta de nutrición en Madrid. Planes personalizados basados en evidencia científica para una alimentación saludable y sostenible.",
+        "social_links": [
+          {
+            "platform": "Instagram",
+            "icon": "fab fa-instagram",
+            "url": "#"
+          },
+          {
+            "platform": "TikTok",
+            "icon": "fab fa-tiktok",
+            "url": "#"
+          },
+          {
+            "platform": "YouTube",
+            "icon": "fab fa-youtube",
+            "url": "#"
+          }
+        ],
+        "quick_links_title": "Navegación",
+        "quick_links": [
+          {
+            "label": "Inicio",
+            "url": "#inicio"
+          },
+          {
+            "label": "Servicios",
+            "url": "#servicios"
+          },
+          {
+            "label": "Testimonios",
+            "url": "#testimonios"
+          },
+          {
+            "label": "Contacto",
+            "url": "#contacto"
+          }
+        ],
+        "services_title": "Servicios",
+        "services_links": [
+          {
+            "label": "Pérdida de Peso",
+            "url": "#"
+          },
+          {
+            "label": "Nutrición Deportiva",
+            "url": "#"
+          },
+          {
+            "label": "Nutrición Clínica",
+            "url": "#"
+          },
+          {
+            "label": "Consulta Online",
+            "url": "#"
+          }
+        ],
+        "contact_title": "Contacto",
+        "contact_info": {
+          "address": "Calle Serrano 45, Madrid",
+          "phone": "+34 600 00 00 00",
+          "email": "hola@nutricionista.com",
+          "hours": "L-V: 9:00 - 20:00"
+        },
+        "copyright": "© 2024 Nutrición con Ciencia. Todos los derechos reservados."
+      }
+    },
+    {
+      "id": "whatsapp_1",
+      "type": "whatsapp_button",
+      "order": 9,
+      "settings": {
+        "phone_number": "34600000000",
+        "default_message": "Hola, me gustaría información sobre tus servicios de nutrición.",
+        "tooltip_text": "¿Hablamos?",
+        "position": "bottom-right"
+      }
+    }
+  ],
+  "seo": {
+    "meta_title": "Nutricionista en Madrid | Planes Personalizados | Consulta Online",
+    "meta_description": "Nutricionista colegiada en Madrid. Planes nutricionales personalizados para pérdida de peso, nutrición deportiva y salud. Consultas presenciales y online.",
+    "meta_keywords": "nutricionista madrid, dietista, plan nutricional, perder peso, nutricion deportiva, consulta nutricion online",
+    "schema_type": "Dietitian",
+    "robots_index": true,
+    "robots_follow": true
+  }
+}

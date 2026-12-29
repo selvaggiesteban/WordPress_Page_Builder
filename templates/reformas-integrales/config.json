@@ -1,0 +1,538 @@
+{
+  "name": "Reformas Integrales",
+  "description": "Plantilla profesional para empresas de reformas y construcción. Incluye calculadora de presupuesto, galería de proyectos y testimonios.",
+  "category": "business",
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "hero",
+      "order": 0,
+      "settings": {
+        "background_type": "image",
+        "background_image": "",
+        "overlay_opacity": 60,
+        "badge_text": "Más de 20 años de experiencia",
+        "badge_icon": "fas fa-award",
+        "title": "Reformas Integrales en Madrid",
+        "title_highlight": "Madrid",
+        "subtitle": "Transformamos tu hogar con la máxima calidad y garantía. Presupuesto sin compromiso.",
+        "cta_primary_text": "Solicitar Presupuesto",
+        "cta_primary_url": "#presupuesto",
+        "cta_primary_icon": "fas fa-calculator",
+        "cta_secondary_text": "Llamar Ahora",
+        "cta_secondary_url": "tel:+34900000000",
+        "cta_secondary_icon": "fas fa-phone",
+        "stats": [
+          {
+            "number": "500",
+            "suffix": "+",
+            "label": "Proyectos completados"
+          },
+          {
+            "number": "98",
+            "suffix": "%",
+            "label": "Clientes satisfechos"
+          },
+          {
+            "number": "20",
+            "suffix": "+",
+            "label": "Años de experiencia"
+          }
+        ],
+        "show_scroll_indicator": true
+      }
+    },
+    {
+      "id": "why_us_1",
+      "type": "why_us",
+      "order": 1,
+      "settings": {
+        "section_tag": "Por qué elegirnos",
+        "title": "La excelencia en cada detalle",
+        "title_highlight": "excelencia",
+        "subtitle": "Nos diferenciamos por nuestra calidad, transparencia y compromiso con cada proyecto.",
+        "columns": "3",
+        "features": [
+          {
+            "icon": "fas fa-shield-alt",
+            "title": "Garantía Total",
+            "description": "5 años de garantía en todos nuestros trabajos y materiales utilizados."
+          },
+          {
+            "icon": "fas fa-clock",
+            "title": "Plazos Garantizados",
+            "description": "Cumplimos con las fechas acordadas. Si nos retrasamos, te compensamos."
+          },
+          {
+            "icon": "fas fa-euro-sign",
+            "title": "Precio Cerrado",
+            "description": "Presupuesto detallado y sin sorpresas. El precio que te damos es el precio final."
+          },
+          {
+            "icon": "fas fa-user-tie",
+            "title": "Asesor Personal",
+            "description": "Un gestor dedicado te acompañará durante todo el proceso de reforma."
+          },
+          {
+            "icon": "fas fa-medal",
+            "title": "Calidad Premium",
+            "description": "Solo trabajamos con marcas de primera calidad y profesionales certificados."
+          },
+          {
+            "icon": "fas fa-broom",
+            "title": "Limpieza Final",
+            "description": "Entregamos tu vivienda lista para entrar a vivir, limpia y reluciente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process_1",
+      "type": "process",
+      "order": 2,
+      "settings": {
+        "section_tag": "Nuestro proceso",
+        "title": "Cómo trabajamos",
+        "title_highlight": "trabajamos",
+        "subtitle": "Un proceso diseñado para garantizar tu tranquilidad en cada paso.",
+        "steps": [
+          {
+            "icon": "fas fa-comments",
+            "title": "Consulta Inicial",
+            "description": "Nos reunimos contigo para entender tus necesidades y visión del proyecto."
+          },
+          {
+            "icon": "fas fa-drafting-compass",
+            "title": "Diseño y Propuesta",
+            "description": "Creamos un diseño personalizado y un presupuesto detallado."
+          },
+          {
+            "icon": "fas fa-hard-hat",
+            "title": "Ejecución",
+            "description": "Nuestro equipo especializado lleva a cabo la reforma con máxima precisión."
+          },
+          {
+            "icon": "fas fa-key",
+            "title": "Entrega",
+            "description": "Te entregamos tu nuevo espacio listo para disfrutar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gallery_1",
+      "type": "gallery",
+      "order": 3,
+      "settings": {
+        "section_tag": "Nuestros proyectos",
+        "title": "Proyectos que inspiran",
+        "title_highlight": "inspiran",
+        "subtitle": "Descubre algunas de nuestras reformas más destacadas.",
+        "show_filters": true,
+        "categories": [
+          {
+            "slug": "integral",
+            "label": "Reforma Integral"
+          },
+          {
+            "slug": "cocina",
+            "label": "Cocinas"
+          },
+          {
+            "slug": "bano",
+            "label": "Baños"
+          }
+        ],
+        "projects": [
+          {
+            "title": "Piso Salamanca",
+            "category": "integral",
+            "location": "Madrid",
+            "tag": "150m²",
+            "image": "",
+            "size": "large"
+          },
+          {
+            "title": "Cocina Moderna",
+            "category": "cocina",
+            "location": "Chamberí",
+            "tag": "25m²",
+            "image": "",
+            "size": "normal"
+          },
+          {
+            "title": "Baño Suite",
+            "category": "bano",
+            "location": "Retiro",
+            "tag": "12m²",
+            "image": "",
+            "size": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "services",
+      "order": 4,
+      "settings": {
+        "section_tag": "Servicios",
+        "title": "Nuestros servicios",
+        "title_highlight": "servicios",
+        "subtitle": "Soluciones completas para transformar tu hogar.",
+        "services": [
+          {
+            "icon": "fas fa-home",
+            "title": "Reforma Integral",
+            "description": "Transformación completa de tu vivienda con diseño personalizado.",
+            "is_featured": true,
+            "badge_text": "Más Popular",
+            "features": [
+              {
+                "text": "Diseño 3D incluido"
+              },
+              {
+                "text": "Gestión de permisos"
+              },
+              {
+                "text": "Garantía de 5 años"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-utensils",
+            "title": "Reforma de Cocina",
+            "description": "Cocinas funcionales y modernas adaptadas a tu estilo de vida.",
+            "features": [
+              {
+                "text": "Diseño ergonómico"
+              },
+              {
+                "text": "Electrodomésticos"
+              },
+              {
+                "text": "Fontanería incluida"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-bath",
+            "title": "Reforma de Baño",
+            "description": "Baños elegantes y funcionales con los mejores acabados.",
+            "features": [
+              {
+                "text": "Platos de ducha"
+              },
+              {
+                "text": "Sanitarios premium"
+              },
+              {
+                "text": "Grifería de diseño"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "calculator_1",
+      "type": "calculator",
+      "order": 5,
+      "settings": {
+        "section_tag": "Calcula tu presupuesto",
+        "title": "¿Cuánto costará tu reforma?",
+        "title_highlight": "reforma",
+        "subtitle": "Obtén una estimación instantánea y sin compromiso.",
+        "step1_title": "¿Qué tipo de reforma necesitas?",
+        "reform_types": [
+          {
+            "value": "integral",
+            "label": "Reforma Integral",
+            "icon": "fas fa-home"
+          },
+          {
+            "value": "cocina",
+            "label": "Cocina",
+            "icon": "fas fa-utensils"
+          },
+          {
+            "value": "bano",
+            "label": "Baño",
+            "icon": "fas fa-bath"
+          },
+          {
+            "value": "otro",
+            "label": "Otro",
+            "icon": "fas fa-tools"
+          }
+        ],
+        "step2_title": "¿Cuántos metros cuadrados?",
+        "quality_options": [
+          {
+            "value": "standard",
+            "label": "Estándar",
+            "price_modifier": "1"
+          },
+          {
+            "value": "premium",
+            "label": "Premium",
+            "price_modifier": "1.5"
+          },
+          {
+            "value": "luxury",
+            "label": "Lujo",
+            "price_modifier": "2"
+          }
+        ],
+        "step3_title": "Recibe tu presupuesto personalizado",
+        "zones": [
+          {
+            "value": "centro",
+            "label": "Madrid Centro"
+          },
+          {
+            "value": "norte",
+            "label": "Zona Norte"
+          },
+          {
+            "value": "sur",
+            "label": "Zona Sur"
+          },
+          {
+            "value": "este",
+            "label": "Zona Este"
+          },
+          {
+            "value": "oeste",
+            "label": "Zona Oeste"
+          }
+        ],
+        "privacy_url": "/politica-privacidad",
+        "success_title": "¡Solicitud enviada!",
+        "success_message": "Te contactaremos en las próximas 24 horas con tu presupuesto personalizado."
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "order": 6,
+      "settings": {
+        "section_tag": "Opiniones de clientes",
+        "title": "Lo que dicen nuestros clientes",
+        "title_highlight": "clientes",
+        "auto_slide": true,
+        "slide_interval": 5000,
+        "testimonials": [
+          {
+            "text": "Increíble trabajo. Transformaron completamente nuestro piso y el resultado superó todas nuestras expectativas. Muy profesionales y puntuales.",
+            "author": "María García",
+            "location": "Madrid, Salamanca",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Excelente experiencia. El equipo fue muy amable y siempre nos mantuvieron informados. La cocina quedó espectacular.",
+            "author": "Carlos López",
+            "location": "Madrid, Chamberí",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Muy recomendables. Precio justo, calidad premium y acabado impecable. Ya estamos pensando en la siguiente reforma.",
+            "author": "Ana Martínez",
+            "location": "Madrid, Retiro",
+            "rating": "5",
+            "avatar": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq_1",
+      "type": "faq",
+      "order": 7,
+      "settings": {
+        "section_tag": "Preguntas frecuentes",
+        "title": "Resolvemos tus dudas",
+        "title_highlight": "dudas",
+        "open_first": true,
+        "faqs": [
+          {
+            "question": "¿Cuánto tiempo dura una reforma integral?",
+            "answer": "El tiempo depende del tamaño y complejidad del proyecto. Una reforma integral de un piso de 80-100m² suele durar entre 8 y 12 semanas. Te daremos un plazo exacto en el presupuesto."
+          },
+          {
+            "question": "¿Tengo que abandonar mi vivienda durante la reforma?",
+            "answer": "Para reformas integrales recomendamos buscar alojamiento alternativo para mayor comodidad. Para reformas parciales, organizamos el trabajo para minimizar las molestias."
+          },
+          {
+            "question": "¿El presupuesto incluye los materiales?",
+            "answer": "Sí, nuestros presupuestos son cerrados e incluyen mano de obra, materiales y gestión de residuos. No hay costes ocultos ni sorpresas."
+          },
+          {
+            "question": "¿Qué garantía ofrecen?",
+            "answer": "Ofrecemos 5 años de garantía en todos nuestros trabajos y en los materiales instalados. Además, disponemos de servicio post-venta para cualquier incidencia."
+          },
+          {
+            "question": "¿Gestionan los permisos necesarios?",
+            "answer": "Sí, nos encargamos de gestionar todos los permisos y licencias necesarias ante el Ayuntamiento y la comunidad de propietarios."
+          }
+        ],
+        "cta_intro": "¿Tienes más preguntas?",
+        "cta_text": "Contáctanos",
+        "cta_url": "#contacto"
+      }
+    },
+    {
+      "id": "cta_1",
+      "type": "cta",
+      "order": 8,
+      "settings": {
+        "title": "¿Listo para transformar tu hogar?",
+        "subtitle": "Solicita tu presupuesto gratuito y sin compromiso. Te contactamos en 24 horas.",
+        "cta_primary_text": "Solicitar Presupuesto",
+        "cta_primary_url": "#presupuesto",
+        "cta_primary_icon": "fas fa-calculator",
+        "cta_secondary_text": "Llamar Ahora",
+        "cta_secondary_url": "tel:+34900000000",
+        "cta_secondary_icon": "fas fa-phone"
+      }
+    },
+    {
+      "id": "contact_1",
+      "type": "contact_form",
+      "order": 9,
+      "settings": {
+        "title": "Contacta con nosotros",
+        "title_highlight": "nosotros",
+        "subtitle": "Estamos aquí para ayudarte. Escríbenos y te responderemos lo antes posible.",
+        "phone": "+34 900 00 00 00",
+        "email": "info@tusreformas.com",
+        "address": "Calle Principal 123, 28001 Madrid",
+        "hours": "Lunes a Viernes: 9:00 - 19:00",
+        "privacy_url": "/politica-privacidad",
+        "submit_text": "Enviar Mensaje",
+        "success_title": "¡Mensaje enviado!",
+        "success_message": "Gracias por contactarnos. Te responderemos en las próximas 24 horas."
+      }
+    },
+    {
+      "id": "footer_1",
+      "type": "footer",
+      "order": 10,
+      "settings": {
+        "company_name": "Reformas Madrid Pro",
+        "description": "Especialistas en reformas integrales con más de 20 años de experiencia en Madrid. Calidad, garantía y servicio profesional.",
+        "logo": "",
+        "social_links": [
+          {
+            "platform": "Facebook",
+            "icon": "fab fa-facebook-f",
+            "url": "#"
+          },
+          {
+            "platform": "Instagram",
+            "icon": "fab fa-instagram",
+            "url": "#"
+          },
+          {
+            "platform": "LinkedIn",
+            "icon": "fab fa-linkedin-in",
+            "url": "#"
+          }
+        ],
+        "quick_links_title": "Enlaces Rápidos",
+        "quick_links": [
+          {
+            "label": "Inicio",
+            "url": "#inicio"
+          },
+          {
+            "label": "Servicios",
+            "url": "#servicios"
+          },
+          {
+            "label": "Proyectos",
+            "url": "#proyectos"
+          },
+          {
+            "label": "Presupuesto",
+            "url": "#presupuesto"
+          },
+          {
+            "label": "Contacto",
+            "url": "#contacto"
+          }
+        ],
+        "services_title": "Servicios",
+        "services_links": [
+          {
+            "label": "Reforma Integral",
+            "url": "#"
+          },
+          {
+            "label": "Reforma de Cocina",
+            "url": "#"
+          },
+          {
+            "label": "Reforma de Baño",
+            "url": "#"
+          },
+          {
+            "label": "Diseño de Interiores",
+            "url": "#"
+          }
+        ],
+        "contact_title": "Contacto",
+        "contact_info": {
+          "address": "Calle Principal 123, 28001 Madrid",
+          "phone": "+34 900 00 00 00",
+          "email": "info@tusreformas.com",
+          "hours": "Lun - Vie: 9:00 - 19:00"
+        },
+        "copyright": "© 2024 Reformas Madrid Pro. Todos los derechos reservados.",
+        "legal_links": [
+          {
+            "label": "Política de Privacidad",
+            "url": "#"
+          },
+          {
+            "label": "Aviso Legal",
+            "url": "#"
+          },
+          {
+            "label": "Cookies",
+            "url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp_1",
+      "type": "whatsapp_button",
+      "order": 11,
+      "settings": {
+        "phone_number": "34600000000",
+        "default_message": "Hola, me interesaría obtener un presupuesto para una reforma.",
+        "tooltip_text": "¿Hablamos?",
+        "position": "bottom-right"
+      }
+    }
+  ],
+  "seo": {
+    "meta_title": "Reformas Integrales en Madrid | Presupuesto Gratis",
+    "meta_description": "Especialistas en reformas integrales en Madrid. Más de 20 años de experiencia, garantía de 5 años y presupuesto sin compromiso. ¡Llámanos!",
+    "meta_keywords": "reformas integrales madrid, reforma vivienda, empresa reformas, presupuesto reforma",
+    "og_title": "Reformas Integrales en Madrid - Presupuesto Gratis",
+    "og_description": "Transforma tu hogar con los mejores profesionales. Garantía de 5 años y precio cerrado.",
+    "schema_type": "HomeAndConstructionBusiness",
+    "robots_index": true,
+    "robots_follow": true
+  }
+}

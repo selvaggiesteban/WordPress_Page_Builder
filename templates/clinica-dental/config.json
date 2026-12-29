@@ -1,0 +1,405 @@
+{
+  "name": "Clínica Dental",
+  "description": "Plantilla profesional para clínicas dentales y odontólogos. Incluye servicios, equipo médico, testimonios y formulario de cita.",
+  "category": "health",
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "hero",
+      "order": 0,
+      "settings": {
+        "background_type": "image",
+        "background_image": "",
+        "overlay_opacity": 55,
+        "badge_text": "Más de 15 años cuidando tu sonrisa",
+        "badge_icon": "fas fa-tooth",
+        "title": "Tu Sonrisa Perfecta Empieza Aquí",
+        "title_highlight": "Perfecta",
+        "subtitle": "Clínica dental de vanguardia con los mejores especialistas. Primera consulta gratuita.",
+        "cta_primary_text": "Pedir Cita Online",
+        "cta_primary_url": "#contacto",
+        "cta_primary_icon": "fas fa-calendar-check",
+        "cta_secondary_text": "Llamar Ahora",
+        "cta_secondary_url": "tel:+34910000000",
+        "cta_secondary_icon": "fas fa-phone",
+        "stats": [
+          {
+            "number": "15000",
+            "suffix": "+",
+            "label": "Pacientes satisfechos"
+          },
+          {
+            "number": "25",
+            "suffix": "+",
+            "label": "Años de experiencia"
+          },
+          {
+            "number": "98",
+            "suffix": "%",
+            "label": "Casos exitosos"
+          }
+        ],
+        "show_scroll_indicator": true
+      }
+    },
+    {
+      "id": "why_us_1",
+      "type": "why_us",
+      "order": 1,
+      "settings": {
+        "section_tag": "Por qué elegirnos",
+        "title": "La excelencia en odontología",
+        "title_highlight": "excelencia",
+        "subtitle": "Tecnología de última generación y un equipo de especialistas comprometidos con tu salud bucal.",
+        "columns": "3",
+        "features": [
+          {
+            "icon": "fas fa-microscope",
+            "title": "Tecnología Avanzada",
+            "description": "Equipos de última generación para diagnósticos precisos y tratamientos menos invasivos."
+          },
+          {
+            "icon": "fas fa-user-md",
+            "title": "Especialistas Certificados",
+            "description": "Equipo multidisciplinar con formación continua en las técnicas más avanzadas."
+          },
+          {
+            "icon": "fas fa-smile",
+            "title": "Tratamientos Sin Dolor",
+            "description": "Técnicas de sedación y anestesia que garantizan tu comodidad durante el tratamiento."
+          },
+          {
+            "icon": "fas fa-clock",
+            "title": "Horarios Flexibles",
+            "description": "Abiertos de lunes a sábado con horarios adaptados a tu disponibilidad."
+          },
+          {
+            "icon": "fas fa-credit-card",
+            "title": "Financiación Sin Intereses",
+            "description": "Planes de pago flexibles para que cuides tu sonrisa sin preocupaciones."
+          },
+          {
+            "icon": "fas fa-shield-alt",
+            "title": "Garantía de Calidad",
+            "description": "Garantía escrita en todos nuestros tratamientos y materiales de primera calidad."
+          }
+        ]
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "services",
+      "order": 2,
+      "settings": {
+        "section_tag": "Nuestros Servicios",
+        "title": "Tratamientos dentales",
+        "title_highlight": "dentales",
+        "subtitle": "Soluciones completas para todas tus necesidades de salud bucal.",
+        "services": [
+          {
+            "icon": "fas fa-teeth",
+            "title": "Implantes Dentales",
+            "description": "Recupera tu sonrisa con implantes de titanio de máxima calidad y durabilidad.",
+            "is_featured": true,
+            "badge_text": "Más Solicitado",
+            "features": [
+              {
+                "text": "Implantes de titanio premium"
+              },
+              {
+                "text": "Técnica mínimamente invasiva"
+              },
+              {
+                "text": "Garantía de por vida"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-teeth-open",
+            "title": "Ortodoncia Invisible",
+            "description": "Alinea tus dientes de forma discreta con alineadores transparentes personalizados.",
+            "features": [
+              {
+                "text": "Alineadores invisibles"
+              },
+              {
+                "text": "Resultados desde 6 meses"
+              },
+              {
+                "text": "Simulación 3D del resultado"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-star",
+            "title": "Estética Dental",
+            "description": "Blanqueamiento, carillas y diseño de sonrisa para una imagen perfecta.",
+            "features": [
+              {
+                "text": "Blanqueamiento LED"
+              },
+              {
+                "text": "Carillas de porcelana"
+              },
+              {
+                "text": "Diseño digital de sonrisa"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "team_1",
+      "type": "team",
+      "order": 3,
+      "settings": {
+        "section_tag": "Nuestro Equipo",
+        "title": "Conoce a nuestros especialistas",
+        "title_highlight": "especialistas",
+        "subtitle": "Un equipo de profesionales dedicados a tu salud bucal.",
+        "members": [
+          {
+            "name": "Dr. Carlos Martínez",
+            "position": "Director Médico - Implantología",
+            "description": "Especialista en implantes dentales con más de 20 años de experiencia.",
+            "experience": "+5000 implantes realizados",
+            "photo": ""
+          },
+          {
+            "name": "Dra. Laura García",
+            "position": "Ortodoncista",
+            "description": "Experta en ortodoncia invisible y tratamientos para niños y adultos.",
+            "experience": "+3000 casos tratados",
+            "photo": ""
+          },
+          {
+            "name": "Dr. Miguel Sánchez",
+            "position": "Endodoncista",
+            "description": "Especializado en tratamientos de conducto y reconstrucciones.",
+            "experience": "+15 años de experiencia",
+            "photo": ""
+          },
+          {
+            "name": "Dra. Ana López",
+            "position": "Estética Dental",
+            "description": "Especialista en carillas, blanqueamiento y diseño de sonrisa.",
+            "experience": "+2000 sonrisas diseñadas",
+            "photo": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "order": 4,
+      "settings": {
+        "section_tag": "Testimonios",
+        "title": "Lo que dicen nuestros pacientes",
+        "title_highlight": "pacientes",
+        "auto_slide": true,
+        "slide_interval": 5000,
+        "testimonials": [
+          {
+            "text": "Después de años con miedo al dentista, encontré esta clínica y todo cambió. El trato es excepcional y los tratamientos indoloros. ¡Mi sonrisa nunca había estado tan bien!",
+            "author": "Patricia Rodríguez",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Me hice los implantes aquí y el resultado es increíble. El equipo es muy profesional y te explican todo con detalle. Muy recomendable.",
+            "author": "Fernando López",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "La ortodoncia invisible superó mis expectativas. En 10 meses mis dientes están perfectos y nadie notó que llevaba alineadores.",
+            "author": "Lucía Fernández",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq_1",
+      "type": "faq",
+      "order": 5,
+      "settings": {
+        "section_tag": "Preguntas Frecuentes",
+        "title": "Resolvemos tus dudas",
+        "title_highlight": "dudas",
+        "open_first": true,
+        "faqs": [
+          {
+            "question": "¿Cuánto dura un implante dental?",
+            "answer": "Con los cuidados adecuados, un implante dental puede durar toda la vida. Es fundamental mantener una buena higiene bucal y acudir a revisiones periódicas."
+          },
+          {
+            "question": "¿Es doloroso el tratamiento de implantes?",
+            "answer": "No. Utilizamos técnicas de anestesia local avanzadas que garantizan un procedimiento completamente indoloro. Además, el postoperatorio suele ser muy llevadero."
+          },
+          {
+            "question": "¿Cuánto cuesta la ortodoncia invisible?",
+            "answer": "El precio varía según la complejidad del caso. Ofrecemos una primera consulta gratuita donde realizamos un estudio completo y presupuesto sin compromiso."
+          },
+          {
+            "question": "¿Aceptáis seguros dentales?",
+            "answer": "Sí, trabajamos con las principales compañías de seguros dentales. Consulta con nosotros para verificar tu cobertura."
+          },
+          {
+            "question": "¿Ofrecéis facilidades de pago?",
+            "answer": "Sí, disponemos de financiación hasta 24 meses sin intereses para que puedas cuidar tu sonrisa sin preocupaciones económicas."
+          }
+        ],
+        "cta_intro": "¿Tienes más preguntas?",
+        "cta_text": "Contáctanos",
+        "cta_url": "#contacto"
+      }
+    },
+    {
+      "id": "cta_1",
+      "type": "cta",
+      "order": 6,
+      "settings": {
+        "title": "¿Listo para transformar tu sonrisa?",
+        "subtitle": "Primera consulta y diagnóstico gratuito. Pide tu cita hoy mismo.",
+        "cta_primary_text": "Pedir Cita Online",
+        "cta_primary_url": "#contacto",
+        "cta_primary_icon": "fas fa-calendar-check",
+        "cta_secondary_text": "Llamar Ahora",
+        "cta_secondary_url": "tel:+34910000000",
+        "cta_secondary_icon": "fas fa-phone"
+      }
+    },
+    {
+      "id": "contact_1",
+      "type": "contact_form",
+      "order": 7,
+      "settings": {
+        "title": "Pide tu cita",
+        "title_highlight": "cita",
+        "subtitle": "Rellena el formulario y te contactaremos para confirmar tu cita.",
+        "phone": "+34 910 00 00 00",
+        "email": "info@clinicadental.com",
+        "address": "Calle Principal 123, 28001 Madrid",
+        "hours": "Lunes a Viernes: 9:00 - 20:00 | Sábados: 10:00 - 14:00",
+        "privacy_url": "/politica-privacidad",
+        "submit_text": "Solicitar Cita",
+        "success_title": "¡Cita solicitada!",
+        "success_message": "Te llamaremos en las próximas horas para confirmar tu cita."
+      }
+    },
+    {
+      "id": "footer_1",
+      "type": "footer",
+      "order": 8,
+      "settings": {
+        "company_name": "Clínica Dental Sonrisa",
+        "description": "Tu clínica dental de confianza en Madrid. Más de 15 años cuidando de tu salud bucal con tecnología de vanguardia.",
+        "social_links": [
+          {
+            "platform": "Facebook",
+            "icon": "fab fa-facebook-f",
+            "url": "#"
+          },
+          {
+            "platform": "Instagram",
+            "icon": "fab fa-instagram",
+            "url": "#"
+          },
+          {
+            "platform": "YouTube",
+            "icon": "fab fa-youtube",
+            "url": "#"
+          }
+        ],
+        "quick_links_title": "Enlaces Rápidos",
+        "quick_links": [
+          {
+            "label": "Inicio",
+            "url": "#inicio"
+          },
+          {
+            "label": "Servicios",
+            "url": "#servicios"
+          },
+          {
+            "label": "Equipo",
+            "url": "#equipo"
+          },
+          {
+            "label": "Pedir Cita",
+            "url": "#contacto"
+          }
+        ],
+        "services_title": "Tratamientos",
+        "services_links": [
+          {
+            "label": "Implantes Dentales",
+            "url": "#"
+          },
+          {
+            "label": "Ortodoncia Invisible",
+            "url": "#"
+          },
+          {
+            "label": "Blanqueamiento",
+            "url": "#"
+          },
+          {
+            "label": "Endodoncia",
+            "url": "#"
+          }
+        ],
+        "contact_title": "Contacto",
+        "contact_info": {
+          "address": "Calle Principal 123, 28001 Madrid",
+          "phone": "+34 910 00 00 00",
+          "email": "info@clinicadental.com",
+          "hours": "L-V: 9:00-20:00 | S: 10:00-14:00"
+        },
+        "copyright": "© 2024 Clínica Dental Sonrisa. Todos los derechos reservados.",
+        "legal_links": [
+          {
+            "label": "Política de Privacidad",
+            "url": "#"
+          },
+          {
+            "label": "Aviso Legal",
+            "url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp_1",
+      "type": "whatsapp_button",
+      "order": 9,
+      "settings": {
+        "phone_number": "34600000000",
+        "default_message": "Hola, me gustaría pedir una cita para una revisión dental.",
+        "tooltip_text": "¿Necesitas ayuda?",
+        "position": "bottom-right"
+      }
+    }
+  ],
+  "seo": {
+    "meta_title": "Clínica Dental en Madrid | Primera Consulta Gratis",
+    "meta_description": "Tu clínica dental de confianza en Madrid. Implantes, ortodoncia invisible, estética dental. Más de 15 años de experiencia. ¡Primera consulta gratuita!",
+    "meta_keywords": "clinica dental madrid, dentista madrid, implantes dentales, ortodoncia invisible, blanqueamiento dental",
+    "schema_type": "Dentist",
+    "robots_index": true,
+    "robots_follow": true
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "name": "Despacho de Abogados",
+  "description": "Plantilla profesional para bufetes de abogados y asesorías legales. Incluye áreas de práctica, equipo, casos de éxito y formulario de consulta.",
+  "category": "professional",
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "hero",
+      "order": 0,
+      "settings": {
+        "background_type": "image",
+        "background_image": "",
+        "overlay_opacity": 65,
+        "badge_text": "Más de 20 años de experiencia legal",
+        "badge_icon": "fas fa-balance-scale",
+        "title": "Defendemos Tus Derechos con Excelencia",
+        "title_highlight": "Derechos",
+        "subtitle": "Abogados expertos en derecho civil, penal, laboral y mercantil. Primera consulta gratuita y sin compromiso.",
+        "cta_primary_text": "Consulta Gratuita",
+        "cta_primary_url": "#contacto",
+        "cta_primary_icon": "fas fa-gavel",
+        "cta_secondary_text": "Llamar Ahora",
+        "cta_secondary_url": "tel:+34910000000",
+        "cta_secondary_icon": "fas fa-phone",
+        "stats": [
+          {
+            "number": "2500",
+            "suffix": "+",
+            "label": "Casos ganados"
+          },
+          {
+            "number": "98",
+            "suffix": "%",
+            "label": "Éxito en juicios"
+          },
+          {
+            "number": "20",
+            "suffix": "+",
+            "label": "Años de experiencia"
+          }
+        ],
+        "show_scroll_indicator": true
+      }
+    },
+    {
+      "id": "why_us_1",
+      "type": "why_us",
+      "order": 1,
+      "settings": {
+        "section_tag": "Por qué elegirnos",
+        "title": "La diferencia de trabajar con profesionales",
+        "title_highlight": "profesionales",
+        "subtitle": "Combinamos experiencia, dedicación y resultados para defender tus intereses.",
+        "columns": "3",
+        "features": [
+          {
+            "icon": "fas fa-trophy",
+            "title": "Resultados Probados",
+            "description": "Más de 2500 casos ganados avalan nuestra trayectoria y compromiso."
+          },
+          {
+            "icon": "fas fa-user-shield",
+            "title": "Atención Personalizada",
+            "description": "Cada cliente recibe un trato único con un abogado dedicado a su caso."
+          },
+          {
+            "icon": "fas fa-comments",
+            "title": "Comunicación Constante",
+            "description": "Te mantenemos informado en cada paso del proceso legal."
+          },
+          {
+            "icon": "fas fa-euro-sign",
+            "title": "Honorarios Transparentes",
+            "description": "Presupuesto claro desde el inicio. Sin costes ocultos ni sorpresas."
+          },
+          {
+            "icon": "fas fa-clock",
+            "title": "Disponibilidad 24/7",
+            "description": "Línea de urgencias para casos que no pueden esperar."
+          },
+          {
+            "icon": "fas fa-handshake",
+            "title": "Compromiso Total",
+            "description": "Nos involucramos personalmente en cada caso hasta conseguir el mejor resultado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "services",
+      "order": 2,
+      "settings": {
+        "section_tag": "Áreas de Práctica",
+        "title": "Especialidades legales",
+        "title_highlight": "legales",
+        "subtitle": "Un equipo multidisciplinar para cubrir todas tus necesidades jurídicas.",
+        "services": [
+          {
+            "icon": "fas fa-home",
+            "title": "Derecho Civil",
+            "description": "Herencias, contratos, reclamaciones, divorcios y derecho de familia.",
+            "is_featured": true,
+            "badge_text": "Más Solicitado",
+            "features": [
+              {
+                "text": "Herencias y testamentos"
+              },
+              {
+                "text": "Divorcios y custodias"
+              },
+              {
+                "text": "Reclamaciones de deudas"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-gavel",
+            "title": "Derecho Penal",
+            "description": "Defensa penal, delitos económicos, contra la propiedad y más.",
+            "features": [
+              {
+                "text": "Defensa penal"
+              },
+              {
+                "text": "Delitos económicos"
+              },
+              {
+                "text": "Recursos y apelaciones"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-briefcase",
+            "title": "Derecho Laboral",
+            "description": "Despidos, reclamaciones, accidentes laborales y negociación.",
+            "features": [
+              {
+                "text": "Despidos improcedentes"
+              },
+              {
+                "text": "Acoso laboral"
+              },
+              {
+                "text": "Accidentes de trabajo"
+              }
+            ],
+            "cta_text": "Más información",
+            "cta_url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "team_1",
+      "type": "team",
+      "order": 3,
+      "settings": {
+        "section_tag": "Nuestro Equipo",
+        "title": "Abogados expertos a tu servicio",
+        "title_highlight": "expertos",
+        "subtitle": "Profesionales con amplia experiencia en sus áreas de especialización.",
+        "members": [
+          {
+            "name": "Dr. Antonio García",
+            "position": "Socio Director - Derecho Civil",
+            "description": "Más de 25 años de experiencia en derecho de familia y sucesiones.",
+            "experience": "Colegiado nº 12345",
+            "photo": ""
+          },
+          {
+            "name": "Dra. Carmen Martínez",
+            "position": "Socia - Derecho Penal",
+            "description": "Especialista en defensa penal y delitos económicos.",
+            "experience": "Ex fiscal de la Audiencia Provincial",
+            "photo": ""
+          },
+          {
+            "name": "Dr. Roberto Sánchez",
+            "position": "Socio - Derecho Laboral",
+            "description": "Experto en derecho del trabajo y seguridad social.",
+            "experience": "+1500 casos laborales ganados",
+            "photo": ""
+          },
+          {
+            "name": "Dra. Elena López",
+            "position": "Asociada - Derecho Mercantil",
+            "description": "Especializada en derecho de sociedades y contratación.",
+            "experience": "MBA por IE Business School",
+            "photo": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "order": 4,
+      "settings": {
+        "section_tag": "Casos de Éxito",
+        "title": "Lo que dicen nuestros clientes",
+        "title_highlight": "clientes",
+        "auto_slide": true,
+        "testimonials": [
+          {
+            "text": "Gracias a su defensa, gané el caso de despido improcedente y recibí la indemnización que me correspondía. Profesionales excepcionales.",
+            "author": "Miguel Fernández",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Resolvieron la herencia de mi padre que llevaba años atascada. Muy profesionales y siempre disponibles para resolver dudas.",
+            "author": "Laura Rodríguez",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Excelentes abogados penalistas. Consiguieron mi absolución en un caso muy complicado. Eternamente agradecido.",
+            "author": "Carlos Moreno",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq_1",
+      "type": "faq",
+      "order": 5,
+      "settings": {
+        "section_tag": "Preguntas Frecuentes",
+        "title": "Resolvemos tus dudas legales",
+        "title_highlight": "dudas",
+        "open_first": true,
+        "faqs": [
+          {
+            "question": "¿La primera consulta es realmente gratuita?",
+            "answer": "Sí, ofrecemos una primera consulta gratuita y sin compromiso donde analizamos tu caso y te explicamos las opciones legales disponibles."
+          },
+          {
+            "question": "¿Cuánto cuestan los servicios de un abogado?",
+            "answer": "Los honorarios dependen de la complejidad del caso. Tras la consulta inicial, te proporcionamos un presupuesto detallado y sin compromiso."
+          },
+          {
+            "question": "¿Trabajan con justicia gratuita?",
+            "answer": "Sí, aceptamos casos de turno de oficio y podemos orientarte para solicitar el beneficio de justicia gratuita si cumples los requisitos."
+          },
+          {
+            "question": "¿Cuánto tarda en resolverse un caso?",
+            "answer": "Depende del tipo de procedimiento y la jurisdicción. Te informaremos de los plazos estimados desde el primer momento."
+          },
+          {
+            "question": "¿Pueden llevar mi caso si vivo fuera de Madrid?",
+            "answer": "Sí, atendemos clientes de toda España. Trabajamos con colaboradores en otras provincias para los trámites presenciales necesarios."
+          }
+        ],
+        "cta_intro": "¿Tienes más preguntas?",
+        "cta_text": "Consulta Gratuita",
+        "cta_url": "#contacto"
+      }
+    },
+    {
+      "id": "contact_1",
+      "type": "contact_form",
+      "order": 6,
+      "settings": {
+        "title": "Consulta tu caso",
+        "title_highlight": "caso",
+        "subtitle": "Cuéntanos tu situación y te asesoraremos sin compromiso.",
+        "phone": "+34 910 00 00 00",
+        "email": "info@abogados.com",
+        "address": "Paseo de la Castellana 123, 28046 Madrid",
+        "hours": "Lunes a Viernes: 9:00 - 20:00",
+        "privacy_url": "/politica-privacidad",
+        "submit_text": "Solicitar Consulta",
+        "success_title": "¡Consulta recibida!",
+        "success_message": "Un abogado de nuestro equipo te contactará en las próximas 24 horas."
+      }
+    },
+    {
+      "id": "footer_1",
+      "type": "footer",
+      "order": 7,
+      "settings": {
+        "company_name": "García & Asociados Abogados",
+        "description": "Despacho de abogados en Madrid con más de 20 años defendiendo los derechos de nuestros clientes.",
+        "social_links": [
+          {
+            "platform": "LinkedIn",
+            "icon": "fab fa-linkedin-in",
+            "url": "#"
+          },
+          {
+            "platform": "Twitter",
+            "icon": "fab fa-twitter",
+            "url": "#"
+          }
+        ],
+        "quick_links_title": "Acceso Rápido",
+        "quick_links": [
+          {
+            "label": "Inicio",
+            "url": "#inicio"
+          },
+          {
+            "label": "Áreas de Práctica",
+            "url": "#servicios"
+          },
+          {
+            "label": "Equipo",
+            "url": "#equipo"
+          },
+          {
+            "label": "Contacto",
+            "url": "#contacto"
+          }
+        ],
+        "services_title": "Áreas de Práctica",
+        "services_links": [
+          {
+            "label": "Derecho Civil",
+            "url": "#"
+          },
+          {
+            "label": "Derecho Penal",
+            "url": "#"
+          },
+          {
+            "label": "Derecho Laboral",
+            "url": "#"
+          },
+          {
+            "label": "Derecho Mercantil",
+            "url": "#"
+          }
+        ],
+        "contact_title": "Contacto",
+        "contact_info": {
+          "address": "Paseo de la Castellana 123, Madrid",
+          "phone": "+34 910 00 00 00",
+          "email": "info@abogados.com",
+          "hours": "Lun - Vie: 9:00 - 20:00"
+        },
+        "copyright": "© 2024 García & Asociados Abogados. Todos los derechos reservados.",
+        "legal_links": [
+          {
+            "label": "Aviso Legal",
+            "url": "#"
+          },
+          {
+            "label": "Política de Privacidad",
+            "url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp_1",
+      "type": "whatsapp_button",
+      "order": 8,
+      "settings": {
+        "phone_number": "34600000000",
+        "default_message": "Hola, necesito asesoramiento legal para mi caso.",
+        "tooltip_text": "Consulta gratis",
+        "position": "bottom-right"
+      }
+    }
+  ],
+  "seo": {
+    "meta_title": "Abogados en Madrid | Consulta Gratuita | García & Asociados",
+    "meta_description": "Despacho de abogados en Madrid. Especialistas en derecho civil, penal y laboral. Primera consulta gratuita. Más de 2500 casos ganados.",
+    "meta_keywords": "abogados madrid, despacho abogados, abogado civil, abogado penal, abogado laboral, consulta legal gratuita",
+    "schema_type": "LegalService",
+    "robots_index": true,
+    "robots_follow": true
+  }
+}

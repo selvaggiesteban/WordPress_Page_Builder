@@ -1,0 +1,418 @@
+{
+  "name": "Estudio de Arquitectura",
+  "description": "Plantilla elegante para estudios de arquitectura y diseño. Incluye galería de proyectos, proceso creativo, equipo y formulario de contacto.",
+  "category": "creative",
+  "blocks": [
+    {
+      "id": "hero_1",
+      "type": "hero",
+      "order": 0,
+      "settings": {
+        "background_type": "image",
+        "background_image": "",
+        "overlay_opacity": 50,
+        "badge_text": "Arquitectura con Alma",
+        "badge_icon": "fas fa-drafting-compass",
+        "title": "Diseñamos Espacios que Inspiran",
+        "title_highlight": "Inspiran",
+        "subtitle": "Estudio de arquitectura especializado en proyectos residenciales, comerciales y de interiorismo. Creamos espacios únicos.",
+        "cta_primary_text": "Ver Proyectos",
+        "cta_primary_url": "#proyectos",
+        "cta_primary_icon": "fas fa-images",
+        "cta_secondary_text": "Contactar",
+        "cta_secondary_url": "#contacto",
+        "cta_secondary_icon": "fas fa-envelope",
+        "stats": [
+          {
+            "number": "150",
+            "suffix": "+",
+            "label": "Proyectos realizados"
+          },
+          {
+            "number": "12",
+            "suffix": "",
+            "label": "Premios de arquitectura"
+          },
+          {
+            "number": "15",
+            "suffix": "+",
+            "label": "Años de experiencia"
+          }
+        ],
+        "show_scroll_indicator": true
+      }
+    },
+    {
+      "id": "why_us_1",
+      "type": "why_us",
+      "order": 1,
+      "settings": {
+        "section_tag": "Nuestra Filosofía",
+        "title": "Arquitectura con propósito",
+        "title_highlight": "propósito",
+        "subtitle": "Cada proyecto es una oportunidad de crear espacios que mejoren la vida de las personas.",
+        "columns": "3",
+        "features": [
+          {
+            "icon": "fas fa-lightbulb",
+            "title": "Diseño Innovador",
+            "description": "Soluciones creativas que desafían lo convencional y crean espacios únicos."
+          },
+          {
+            "icon": "fas fa-leaf",
+            "title": "Sostenibilidad",
+            "description": "Proyectos eco-responsables con certificaciones LEED y BREEAM."
+          },
+          {
+            "icon": "fas fa-users",
+            "title": "Diseño Centrado en Personas",
+            "description": "Espacios que responden a las necesidades reales de quienes los habitan."
+          },
+          {
+            "icon": "fas fa-cube",
+            "title": "Tecnología BIM",
+            "description": "Modelado 3D avanzado para visualizar tu proyecto antes de construir."
+          },
+          {
+            "icon": "fas fa-handshake",
+            "title": "Servicio Integral",
+            "description": "Te acompañamos desde la idea inicial hasta la entrega de llaves."
+          },
+          {
+            "icon": "fas fa-award",
+            "title": "Excelencia Reconocida",
+            "description": "Múltiples premios nacionales e internacionales de arquitectura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process_1",
+      "type": "process",
+      "order": 2,
+      "settings": {
+        "section_tag": "Nuestro Proceso",
+        "title": "Cómo damos vida a tu proyecto",
+        "title_highlight": "vida",
+        "subtitle": "Un proceso colaborativo donde tu visión se transforma en realidad.",
+        "steps": [
+          {
+            "icon": "fas fa-comments",
+            "title": "Escucha Activa",
+            "description": "Entendemos tus necesidades, sueños y presupuesto en una primera reunión."
+          },
+          {
+            "icon": "fas fa-pencil-ruler",
+            "title": "Conceptualización",
+            "description": "Desarrollamos conceptos y bocetos que capturan la esencia de tu proyecto."
+          },
+          {
+            "icon": "fas fa-cube",
+            "title": "Diseño Detallado",
+            "description": "Creamos planos técnicos, renders 3D y toda la documentación necesaria."
+          },
+          {
+            "icon": "fas fa-hard-hat",
+            "title": "Dirección de Obra",
+            "description": "Supervisamos cada detalle de la construcción hasta la entrega final."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gallery_1",
+      "type": "gallery",
+      "order": 3,
+      "settings": {
+        "section_tag": "Portfolio",
+        "title": "Proyectos destacados",
+        "title_highlight": "destacados",
+        "subtitle": "Una selección de nuestros trabajos más representativos.",
+        "show_filters": true,
+        "categories": [
+          {
+            "slug": "residencial",
+            "label": "Residencial"
+          },
+          {
+            "slug": "comercial",
+            "label": "Comercial"
+          },
+          {
+            "slug": "interiorismo",
+            "label": "Interiorismo"
+          }
+        ],
+        "projects": [
+          {
+            "title": "Casa Mirador",
+            "category": "residencial",
+            "location": "La Moraleja, Madrid",
+            "tag": "450 m²",
+            "image": "",
+            "size": "large"
+          },
+          {
+            "title": "Oficinas TechHub",
+            "category": "comercial",
+            "location": "Azca, Madrid",
+            "tag": "1200 m²",
+            "image": "",
+            "size": "normal"
+          },
+          {
+            "title": "Loft Industrial",
+            "category": "interiorismo",
+            "location": "Malasaña, Madrid",
+            "tag": "180 m²",
+            "image": "",
+            "size": "normal"
+          },
+          {
+            "title": "Villa Mediterránea",
+            "category": "residencial",
+            "location": "Marbella",
+            "tag": "600 m²",
+            "image": "",
+            "size": "normal"
+          },
+          {
+            "title": "Hotel Boutique",
+            "category": "comercial",
+            "location": "Madrid Centro",
+            "tag": "2000 m²",
+            "image": "",
+            "size": "large"
+          }
+        ]
+      }
+    },
+    {
+      "id": "services_1",
+      "type": "services",
+      "order": 4,
+      "settings": {
+        "section_tag": "Servicios",
+        "title": "Qué hacemos",
+        "title_highlight": "hacemos",
+        "subtitle": "Servicios integrales de arquitectura y diseño.",
+        "services": [
+          {
+            "icon": "fas fa-home",
+            "title": "Arquitectura Residencial",
+            "description": "Viviendas unifamiliares, apartamentos y complejos residenciales.",
+            "is_featured": true,
+            "badge_text": "Destacado",
+            "features": [
+              {
+                "text": "Obra nueva y reformas"
+              },
+              {
+                "text": "Estudios de viabilidad"
+              },
+              {
+                "text": "Licencias y permisos"
+              }
+            ],
+            "cta_text": "Saber más",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-building",
+            "title": "Arquitectura Comercial",
+            "description": "Oficinas, locales comerciales, hoteles y espacios de trabajo.",
+            "features": [
+              {
+                "text": "Espacios de trabajo"
+              },
+              {
+                "text": "Retail y hostelería"
+              },
+              {
+                "text": "Certificaciones LEED"
+              }
+            ],
+            "cta_text": "Saber más",
+            "cta_url": "#"
+          },
+          {
+            "icon": "fas fa-couch",
+            "title": "Interiorismo",
+            "description": "Diseño de interiores que combina estética y funcionalidad.",
+            "features": [
+              {
+                "text": "Diseño conceptual"
+              },
+              {
+                "text": "Mobiliario a medida"
+              },
+              {
+                "text": "Decoración integral"
+              }
+            ],
+            "cta_text": "Saber más",
+            "cta_url": "#"
+          }
+        ]
+      }
+    },
+    {
+      "id": "team_1",
+      "type": "team",
+      "order": 5,
+      "settings": {
+        "section_tag": "El Equipo",
+        "title": "Las mentes creativas",
+        "title_highlight": "creativas",
+        "subtitle": "Un equipo multidisciplinar apasionado por la arquitectura.",
+        "members": [
+          {
+            "name": "Arq. Pablo Hernández",
+            "position": "Director Creativo",
+            "description": "ETSAM, Premio FAD 2019. Especialista en vivienda unifamiliar.",
+            "experience": "+150 proyectos dirigidos",
+            "photo": ""
+          },
+          {
+            "name": "Arq. María Torres",
+            "position": "Directora de Proyectos",
+            "description": "Columbia GSAPP, certificada LEED AP. Experta en arquitectura sostenible.",
+            "experience": "12 certificaciones LEED",
+            "photo": ""
+          },
+          {
+            "name": "Dis. Ana Ruiz",
+            "position": "Directora de Interiorismo",
+            "description": "IED Milán. Especializada en diseño residencial de lujo.",
+            "experience": "+80 proyectos de interiorismo",
+            "photo": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "testimonials_1",
+      "type": "testimonials",
+      "order": 6,
+      "settings": {
+        "section_tag": "Testimonios",
+        "title": "Lo que dicen nuestros clientes",
+        "auto_slide": true,
+        "testimonials": [
+          {
+            "text": "Diseñaron la casa de nuestros sueños. Superaron nuestras expectativas en cada detalle. El proceso fue transparente y el resultado, espectacular.",
+            "author": "Familia González-Ruiz",
+            "location": "La Moraleja",
+            "rating": "5",
+            "avatar": ""
+          },
+          {
+            "text": "Transformaron nuestras oficinas en un espacio que refleja nuestra cultura de empresa. La productividad del equipo ha aumentado notablemente.",
+            "author": "CEO, TechStartup SL",
+            "location": "Madrid",
+            "rating": "5",
+            "avatar": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact_1",
+      "type": "contact_form",
+      "order": 7,
+      "settings": {
+        "title": "Hablemos de tu proyecto",
+        "title_highlight": "proyecto",
+        "subtitle": "Cuéntanos tu idea y exploraremos juntos las posibilidades.",
+        "phone": "+34 910 00 00 00",
+        "email": "estudio@arquitectos.com",
+        "address": "Calle Velázquez 25, 28001 Madrid",
+        "hours": "Lunes a Viernes: 9:30 - 19:00",
+        "privacy_url": "/politica-privacidad",
+        "submit_text": "Enviar Mensaje",
+        "success_title": "¡Mensaje enviado!",
+        "success_message": "Nos pondremos en contacto contigo para agendar una reunión."
+      }
+    },
+    {
+      "id": "footer_1",
+      "type": "footer",
+      "order": 8,
+      "settings": {
+        "company_name": "Estudio Arquitectura Hernández",
+        "description": "Estudio de arquitectura en Madrid especializado en diseño residencial y comercial de alta calidad.",
+        "social_links": [
+          {
+            "platform": "Instagram",
+            "icon": "fab fa-instagram",
+            "url": "#"
+          },
+          {
+            "platform": "Pinterest",
+            "icon": "fab fa-pinterest",
+            "url": "#"
+          },
+          {
+            "platform": "LinkedIn",
+            "icon": "fab fa-linkedin-in",
+            "url": "#"
+          }
+        ],
+        "quick_links_title": "Navegación",
+        "quick_links": [
+          {
+            "label": "Inicio",
+            "url": "#inicio"
+          },
+          {
+            "label": "Proyectos",
+            "url": "#proyectos"
+          },
+          {
+            "label": "Servicios",
+            "url": "#servicios"
+          },
+          {
+            "label": "Contacto",
+            "url": "#contacto"
+          }
+        ],
+        "services_title": "Servicios",
+        "services_links": [
+          {
+            "label": "Arquitectura Residencial",
+            "url": "#"
+          },
+          {
+            "label": "Arquitectura Comercial",
+            "url": "#"
+          },
+          {
+            "label": "Interiorismo",
+            "url": "#"
+          },
+          {
+            "label": "Consultoría",
+            "url": "#"
+          }
+        ],
+        "contact_title": "Contacto",
+        "contact_info": {
+          "address": "Calle Velázquez 25, Madrid",
+          "phone": "+34 910 00 00 00",
+          "email": "estudio@arquitectos.com",
+          "hours": "L-V: 9:30 - 19:00"
+        },
+        "copyright": "© 2024 Estudio Arquitectura Hernández. Todos los derechos reservados."
+      }
+    }
+  ],
+  "seo": {
+    "meta_title": "Estudio de Arquitectura en Madrid | Diseño Residencial y Comercial",
+    "meta_description": "Estudio de arquitectura en Madrid especializado en viviendas de diseño, espacios comerciales e interiorismo. Más de 150 proyectos realizados.",
+    "meta_keywords": "estudio arquitectura madrid, arquitecto madrid, diseño residencial, interiorismo, arquitectura sostenible",
+    "schema_type": "Architect",
+    "robots_index": true,
+    "robots_follow": true
+  }
+}
